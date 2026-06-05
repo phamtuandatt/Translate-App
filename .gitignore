@@ -1,0 +1,87 @@
+# Ignore build output
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code settings
+.vscode/
+
+# Rider settings
+.idea/
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Desktop.ini
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Logs
+*.log
+
+# Database files (if any local test DB)
+*.mdf
+*.ldf
+
+# Publish output
+publish/
+*.publish.xml
+
+# User-specific files
+*.vspscc
+*.vssscc
+
+# Test results
+TestResults/
+*.trx
+
+# Backup & temp files
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Local config
+appsettings.Development.json
+secrets.json
+
+# SQL scripts output
+*.sql
+
+# Ignore database connection config if present
+Database/connection.config
+
+# Ignore any local environment files
+.env
+.env.*
+
+# Ignore ReSharper files
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Ignore JetBrains Rider files
+.idea/
+
+# Ignore Visual Studio for Mac
+.vs/
+
+# Ignore local database
+*.db
